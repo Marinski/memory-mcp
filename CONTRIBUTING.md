@@ -57,8 +57,8 @@ pnpm build   # full workspace build
 
 ## Design principles
 
-- The **spec** (`docs/mcp/memory-mcp-spec.md`) is the source of truth for intended
-  behavior — read it before proposing an architectural change.
+- The **design spec** is kept by the maintainer outside the repo (since 7 Dec 2026);
+  open an issue to discuss an architectural change before proposing it.
 - The **eval harness** (`pnpm eval`, recall@5/MRR/p95 against a hand-written
   golden query set) is the real acceptance gate for retrieval-quality changes,
   not just passing unit tests.

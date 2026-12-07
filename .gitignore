@@ -7,3 +7,9 @@ deploy/.env
 deploy/pull-remote-sessions.env
 .claude/
 __pycache__/
+
+# Agent handoffs never go in the repo
+ai-handoff-*.md
+
+# Rollback copies of env files hold secrets: never commit them
+.env.bak*

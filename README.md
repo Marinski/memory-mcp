@@ -2,8 +2,9 @@
 
 Personal cross-tool memory: a searchable episodic archive of AI sessions from
 all devices plus a curated, high-trust semantic facts layer, exposed through an
-MCP server. Designed for a self-hosted arm64 box, WG-only. See
-[docs/mcp/memory-mcp-spec.md](docs/mcp/memory-mcp-spec.md) for the full design.
+MCP server. Designed for a self-hosted arm64 box, WG-only. The design spec and
+planning notes are kept outside this repo, in the maintainer's own spec folder
+(since 7 Dec 2026); this README and the code are the public reference.
 
 ## Layout
 
